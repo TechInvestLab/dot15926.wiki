@@ -1,5 +1,3 @@
-.15926 Platform is a name for an architecture and a set of interfaces and libraries to work with semantic data in RDF format, and specifically with data compliant to the ISO 15926 standard. It is developed by TechInvestLab.ru to facilitate creation of semantic applications to work with data in all possible ways – read, visualize, explore, search, reason, map, write, exchange, etc.
-
 In .15926 Editor you can: 
 
 • Browse ISO 15926 upper ontology in three different namespaces: PCA, RDS/WIP or ISO.
